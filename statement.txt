@@ -1,0 +1,462 @@
+
+
+                                 BANK OF BARODA              Date   :16-08-2025
+                                  KOMARIPALEM                Time   :  16:59:19
+         ADDRESS:
+         HELPLINE NO.  :  18005700/18005000
+         BRANCH PHONE NO.   :
+         MICR CODE: 533012025  IFSC CODE: BARB0VJKPLM        Page No:         1
+----------------------------------------------------------------------------------------------------------------------------------
+A/C Name        :M/S.   LAKSHMI NARASIMHA VENTURES
+Address         :5 218
+                 PIL
+City            :EAST GODAVARPin Code  : 533346
+CKYC Number     :
+Tel No.         :
+Nomination Flag :N                     Nominee Name :
+Scheme Description :   bob ADVANTAGE CURRENT ACCOUNT
+Joint Holders   :LAKSHMI NARASIMHA VENTURES
+
+----------------------------------------------------------------------------------------------------------------------------------
+A/C Number   :   84500200001270                   Account Open Date :11-09-2023
+
+      Statement of account for the period of 01-08-2024 to 14-08-2025
+----------------------------------------------------------------------------------------------------------------------------------
+DATE     PARTICULARS    CHQ.NO.      WITHDRAWALS        DEPOSITS         BALANCE
+----------------------------------------------------------------------------------------------------------------------------------
+01-08-24 B/F                                                            1,052.91Cr
+
+06-08-24 RTGS-KVBLR5202                              6,00,000.00     6,01,052.91Cr
+
+         RTGS-KVBLR52024080653198139-G RAJABBAI
+06-08-24 TO CASH        23           6,00,000.00                        1,052.91Cr
+
+         TO CASH PADALA SRINIVASA REDDY
+08-08-24 SMS Charges                        0.71                        1,052.20Cr
+
+         SMS Charges for JUN 24
+15-08-24 SMS Charges                        0.71                        1,051.49Cr
+
+         SMS Charges for JUL 24
+29-08-24 RTGS-KVBLR5202                             10,00,000.00    10,01,051.49Cr
+
+         RTGS-KVBLR52024082953596554-G RAJABBAI
+30-08-24 Charges for                       58.00                    10,00,993.49Cr
+
+         Charges for PORD Customer Payment :002199096498
+30-08-24 RTGS-BARBR5202 000025      10,00,000.00                          993.49Cr
+
+         RTGS-BARBR52024083000757786-SABBELLA SATISHREDDY-S
+04-09-24 RTGS-KVBLR5202                              6,00,000.00     6,00,993.49Cr
+
+         RTGS-KVBLR52024090453717508-G RAJABBAI
+04-09-24 Charges for                       29.00                     6,00,964.49Cr
+
+         Charges for PORD Customer Payment :002210860329
+04-09-24 RTGS-BARBR5202 000026       3,75,000.00                     2,25,964.49Cr
+
+         RTGS-BARBR52024090400768683-K VENKATA REDDY-STATE
+09-09-24 TO TRANSFER T  29           2,25,000.00                          964.49Cr
+
+         TO TRANSFER T SANTHOSHI-VJKPLM
+18-09-24 RTGS-KVBLR5202                             10,00,000.00    10,00,964.49Cr
+
+----------------------------------------------------------------------------------------------------------------------------------
+Page Total:                       22,00,088.42    32,00,000.00    10,00,964.49Cr
+----------------------------------------------------------------------------------------------------------------------------------
+
+ Note: Cheques received in inward clearing will be considered for debiting/
+returning on the basis opening balance in account
+Unless the constituent notifies the bank of any discrepancy in this statement
+
+
+                                 BANK OF BARODA              Date   :16-08-2025
+                                  KOMARIPALEM                Time   :  16:59:19
+         ADDRESS:
+         HELPLINE NO.  :  18005700/18005000
+         BRANCH PHONE NO.   :
+         MICR CODE: 533012025  IFSC CODE: BARB0VJKPLM        Page No:         2
+         RTGS-KVBLR52024091853944904-G RAJABBAI
+
+----------------------------------------------------------------------------------------------------------------------------------
+A/C Number   :   84500200001270                   Account Open Date :11-09-2023
+
+      Statement of account for the period of 01-08-2024 to 14-08-2025
+----------------------------------------------------------------------------------------------------------------------------------
+DATE     PARTICULARS    CHQ.NO.      WITHDRAWALS        DEPOSITS         BALANCE
+----------------------------------------------------------------------------------------------------------------------------------
+19-09-24 Charges for                       17.40                    10,00,947.09Cr
+
+         Charges for PORD Customer Payment :002245256712
+19-09-24 NEFT-BARBS2426 000027       1,50,000.00                     8,50,947.09Cr
+
+         NEFT-BARBS24263437550-SRINIVASA REDDY PADALA-STATE
+24-09-24 TO TRANSFER T  28           5,00,000.00                     3,50,947.09Cr
+
+         TO TRANSFER T SANTOSHI-VJKPLM
+27-09-24 SMS Charges                        0.71                     3,50,946.38Cr
+
+         SMS Charges for AUG 24
+03-10-24 RTGS-KVBLR5202                              8,00,000.00    11,50,946.38Cr
+
+         RTGS-KVBLR52024100354208753-G RAJABBAI
+04-10-24 RTGS-KVBLR5202                              8,94,000.00    20,44,946.38Cr
+
+         RTGS-KVBLR52024100454233443-G RAJABBAI
+05-10-24 Charges for                       58.00                    20,44,888.38Cr
+
+         Charges for PORD Customer Payment :002281322232
+05-10-24 RTGS-BARBR5202 000030      16,94,000.00                     3,50,888.38Cr
+
+         RTGS-BARBR52024100500804916-CSR MURTHY-HDFC BANK L
+07-10-24 RTGS-KVBLR5202                              6,00,000.00     9,50,888.38Cr
+
+         RTGS-KVBLR52024100754287785-G RAJABBAI
+07-10-24 BY CASH                                     2,55,000.00    12,05,888.38Cr
+         BY CASH
+07-10-24 DISTRICT       36           2,01,180.00                    10,04,708.38Cr
+
+         DISTRICT PROHIBITION AND EXCISE OFFICER RAJAHMAHEN
+07-10-24 DISTRICT       31           2,01,180.00                     8,03,528.38Cr
+
+         DISTRICT PROHIBITION AND EXCISE OFFICER RAJAHMAHEN
+07-10-24 DISTRICT       32           2,01,180.00                     6,02,348.38Cr
+
+         DISTRICT PROHIBITION AND EXCISE OFFICER RAJAHMAHEN
+07-10-24 TO             35           2,01,180.00                     4,01,168.38Cr
+
+         TO DD-VJKPLM-VJKPLM
+07-10-24 DISTRICT       34           2,01,180.00                     1,99,988.38Cr
+
+         DISTRICT PROHIBITION AND EXCISE OFFICER AMALAPURAM
+07-10-24 DIGITB-VADODAR 96095365                        1,300.00     2,01,288.38Cr
+
+----------------------------------------------------------------------------------------------------------------------------------
+Page Total:                       33,49,976.11    25,50,300.00     2,01,288.38Cr
+----------------------------------------------------------------------------------------------------------------------------------
+
+ Note: Cheques received in inward clearing will be considered for debiting/
+returning on the basis opening balance in account
+Unless the constituent notifies the bank of any discrepancy in this statement
+
+
+                                 BANK OF BARODA              Date   :16-08-2025
+                                  KOMARIPALEM                Time   :  16:59:19
+         ADDRESS:
+         HELPLINE NO.  :  18005700/18005000
+         BRANCH PHONE NO.   :
+         MICR CODE: 533012025  IFSC CODE: BARB0VJKPLM        Page No:         3
+         UPI/724396095365/16:55:55/UPI/mallireddysuresh021
+
+----------------------------------------------------------------------------------------------------------------------------------
+A/C Number   :   84500200001270                   Account Open Date :11-09-2023
+
+      Statement of account for the period of 01-08-2024 to 14-08-2025
+----------------------------------------------------------------------------------------------------------------------------------
+DATE     PARTICULARS    CHQ.NO.      WITHDRAWALS        DEPOSITS         BALANCE
+----------------------------------------------------------------------------------------------------------------------------------
+07-10-24 DISTRICT       33           2,01,180.00                          108.38Cr
+
+         DISTRICT PROHIBITION AND EXCISE OFFICER RAJAHMAHEN
+10-10-24 DIGITA-MUMBAI/                              2,00,000.00     2,00,108.38Cr
+
+         NEFT-SBIN324284225149-SREE SIVA SRINIVASA TRADERS
+10-10-24 Charges for                       29.00                     2,00,079.38Cr
+
+         Charges for PORD Customer Payment :002294348725
+10-10-24 RTGS-BARBR5202 000037       2,00,000.00                           79.38Cr
+
+         RTGS-BARBR52024101000837592-JANAKI RAMA REDDY-STAT
+15-10-24 SMS Charges                        1.42                           77.96Cr
+
+         SMS Charges for SEP 24
+13-11-24 SMS Charges                        2.60                           75.36Cr
+
+         SMS Charges for OCT 24
+15-11-24 RTGS-KVBLR5202                              5,00,000.00     5,00,075.36Cr
+
+         RTGS-KVBLR52024111554989012-G RAJABBAI
+16-11-24 TO TRANSFER T  40           3,92,000.00                     1,08,075.36Cr
+
+         TO TRANSFER T SANTHOSHI-VJKPLM
+16-11-24 Charges for                        5.60                     1,08,069.76Cr
+
+         Charges for PORD Customer Payment :002381116646
+16-11-24 NEFT-BARBW2432 000042       1,00,000.00                        8,069.76Cr
+
+         NEFT-BARBW24321088059-PADALA SATTI REDDY-STATE BAN
+04-12-24 RTGS-KVBLR5202                              5,00,000.00     5,08,069.76Cr
+
+         RTGS-KVBLR52024120455318592-G RAJABBAI
+04-12-24 TO CASH        43           4,90,000.00                       18,069.76Cr
+
+         TO CASH PADALA SRINIVASA REDDY
+19-12-24 SMS Charges                        0.71                       18,069.05Cr
+
+         SMS Charges for NOV 24
+19-12-24 RTGS-SBINR5202                              5,00,000.00     5,18,069.05Cr
+
+         RTGS-SBINR52024121969301481-POTHAMSETTI SIVA SATYA
+19-12-24 TO CASH SELF   46           4,90,000.00                       28,069.05Cr
+         TO CASH SELF
+19-12-24 TDS U/S 194N                   8,600.00                       19,469.05Cr
+
+----------------------------------------------------------------------------------------------------------------------------------
+Page Total:                       18,81,819.33    17,00,000.00       19,469.05Cr
+----------------------------------------------------------------------------------------------------------------------------------
+
+ Note: Cheques received in inward clearing will be considered for debiting/
+returning on the basis opening balance in account
+Unless the constituent notifies the bank of any discrepancy in this statement
+
+
+                                 BANK OF BARODA              Date   :16-08-2025
+                                  KOMARIPALEM                Time   :  16:59:19
+         ADDRESS:
+         HELPLINE NO.  :  18005700/18005000
+         BRANCH PHONE NO.   :
+         MICR CODE: 533012025  IFSC CODE: BARB0VJKPLM        Page No:         4
+         TDS U/S 194N ON CASHWD
+
+----------------------------------------------------------------------------------------------------------------------------------
+A/C Number   :   84500200001270                   Account Open Date :11-09-2023
+
+      Statement of account for the period of 01-08-2024 to 14-08-2025
+----------------------------------------------------------------------------------------------------------------------------------
+DATE     PARTICULARS    CHQ.NO.      WITHDRAWALS        DEPOSITS         BALANCE
+----------------------------------------------------------------------------------------------------------------------------------
+10-01-25 RTGS-KVBLR5202                             12,00,000.00    12,19,469.05Cr
+
+         RTGS-KVBLR52025011056020145-G RAJABBAI
+10-01-25 Charges for                       58.00                    12,19,411.05Cr
+
+         Charges for PORD Customer Payment :002509097673
+10-01-25 RTGS-BARBR5202 000047      12,00,000.00                       19,411.05Cr
+
+         RTGS-BARBR52025011000983516-SRI SATHYA ENTEPRISES-
+15-01-25 SMS Charges                        0.47                       19,410.58Cr
+
+         SMS Charges for DEC 24
+17-02-25 DIGITA-MUMBAI/                                24,000.00       43,410.58Cr
+
+         NEFT-KVBLH00229016974-G RAJABBAI
+19-02-25 TO CASH        48             24,000.00                       19,410.58Cr
+
+         TO CASH PADALA SRINIVASA REDDY
+20-02-25 SMS Charges                        0.47                       19,410.11Cr
+
+         SMS Charges for JAN 25
+20-02-25 TDS U/S 194N                     480.00                       18,930.11Cr
+
+         TDS U/S 194N ON CASHWD
+16-03-25 SMS Charges                        0.47                       18,929.64Cr
+
+         SMS Charges for FEB 25
+18-03-25 0000-MUMBAI/LE                   147.50                       18,782.14Cr
+
+         LEDGER FOLIO CHARGES - CA
+26-03-25 RTGS-KVBLR5202                              9,00,000.00     9,18,782.14Cr
+
+         RTGS-KVBLR52025032657442793-G RAJABBAI
+26-03-25 Charges for                       58.00                     9,18,724.14Cr
+
+         Charges for PORD Customer Payment :002683160418
+26-03-25 RTGS-BARBR5202 000049       9,00,000.00                       18,724.14Cr
+
+         RTGS-BARBR52025032600917532-K SATYANARAYANA REDDY-
+27-03-25 RTGS-KVBLR5202                              9,00,000.00     9,18,724.14Cr
+
+         RTGS-KVBLR52025032757471071-G RAJABBAI
+27-03-25 Charges for                       58.00                     9,18,666.14Cr
+
+         Charges for PORD Customer Payment :002686195494
+27-03-25 RTGS-BARBR5202 000050       9,00,000.00                       18,666.14Cr
+----------------------------------------------------------------------------------------------------------------------------------
+Page Total:                       30,24,802.91    30,24,000.00       18,666.14Cr
+----------------------------------------------------------------------------------------------------------------------------------
+
+ Note: Cheques received in inward clearing will be considered for debiting/
+returning on the basis opening balance in account
+Unless the constituent notifies the bank of any discrepancy in this statement
+
+
+                                 BANK OF BARODA              Date   :16-08-2025
+                                  KOMARIPALEM                Time   :  16:59:19
+         ADDRESS:
+         HELPLINE NO.  :  18005700/18005000
+         BRANCH PHONE NO.   :
+         MICR CODE: 533012025  IFSC CODE: BARB0VJKPLM        Page No:         5
+
+         RTGS-BARBR52025032700790243-K SATYANARAYANA REDDY-
+
+----------------------------------------------------------------------------------------------------------------------------------
+A/C Number   :   84500200001270                   Account Open Date :11-09-2023
+
+      Statement of account for the period of 01-08-2024 to 14-08-2025
+----------------------------------------------------------------------------------------------------------------------------------
+DATE     PARTICULARS    CHQ.NO.      WITHDRAWALS        DEPOSITS         BALANCE
+----------------------------------------------------------------------------------------------------------------------------------
+02-04-25 RTGS-KVBLR5202                              9,00,000.00     9,18,666.14Cr
+
+         RTGS-KVBLR52025040257597676-G RAJABBAI
+03-04-25 Charges for                       29.00                     9,18,637.14Cr
+
+         Charges for PORD Customer Payment :002704036211
+03-04-25 RTGS-BARBR5202 52           2,66,503.00                     6,52,134.14Cr
+
+         RTGS-BARBR52025040300938661-S V V SATYANARAYANA RE
+03-04-25 Charges for                       58.00                     6,52,076.14Cr
+
+         Charges for PORD Customer Payment :002704032947
+03-04-25 RTGS-BARBR5202 51           6,50,000.00                        2,076.14Cr
+
+         RTGS-BARBR52025040300938812-K SATYANARAYANA-STATE
+07-04-25 RTGS-KVBLR5202                              9,00,000.00     9,02,076.14Cr
+
+         RTGS-KVBLR52025040757698304-G RAJABBAI
+08-04-25 Charges for                       58.00                     9,02,018.14Cr
+
+         Charges for PORD Customer Payment :002716294423
+08-04-25 RTGS-BARBR5202 000053       9,00,000.00                        2,018.14Cr
+
+         RTGS-BARBR52025040800957123-K SATYANARAYANA REDDY-
+10-04-25 SMS Charges                        0.94                        2,017.20Cr
+
+         SMS Charges for MAR 25
+12-05-25 RTGS-KVBLR5202                              7,62,000.00     7,64,017.20Cr
+
+         RTGS-KVBLR52025051258369870-G RAJABBAI
+12-05-25 Charges for                       58.00                     7,63,959.20Cr
+
+         Charges for PORD Customer Payment :002791573445
+12-05-25 RTGS-BARBR5202 000060       7,62,000.00                        1,959.20Cr
+
+         RTGS-BARBR52025051200870869-K SATYANARAYANA REDDY-
+13-05-25 RTGS-KVBLR5202                              7,60,000.00     7,61,959.20Cr
+
+         RTGS-KVBLR52025051358396559-G RAJABBAI
+14-05-25 Charges for                       29.00                     7,61,930.20Cr
+
+         Charges for PORD Customer Payment :002796304787
+14-05-25 RTGS-BARBR5202 000061       3,60,000.00                     4,01,930.20Cr
+
+         RTGS-BARBR52025051400994754-KARRI SATHI REDDY-STAT
+----------------------------------------------------------------------------------------------------------------------------------
+Page Total:                       29,38,735.94    33,22,000.00     4,01,930.20Cr
+----------------------------------------------------------------------------------------------------------------------------------
+
+ Note: Cheques received in inward clearing will be considered for debiting/
+returning on the basis opening balance in account
+Unless the constituent notifies the bank of any discrepancy in this statement
+
+
+                                 BANK OF BARODA              Date   :16-08-2025
+                                  KOMARIPALEM                Time   :  16:59:19
+         ADDRESS:
+         HELPLINE NO.  :  18005700/18005000
+         BRANCH PHONE NO.   :
+         MICR CODE: 533012025  IFSC CODE: BARB0VJKPLM        Page No:         6
+
+----------------------------------------------------------------------------------------------------------------------------------
+A/C Number   :   84500200001270                   Account Open Date :11-09-2023
+
+      Statement of account for the period of 01-08-2024 to 14-08-2025
+----------------------------------------------------------------------------------------------------------------------------------
+DATE     PARTICULARS    CHQ.NO.      WITHDRAWALS        DEPOSITS         BALANCE
+----------------------------------------------------------------------------------------------------------------------------------
+14-05-25 Charges for                       29.00                     4,01,901.20Cr
+
+         Charges for PORD Customer Payment :002796307161
+14-05-25 RTGS-BARBR5202 000062       4,00,000.00                        1,901.20Cr
+
+         RTGS-BARBR52025051400999231-NALLAMILLI RAMIREDDY-U
+22-05-25 SMS Charges                        1.42                        1,899.78Cr
+
+         SMS Charges for APR 25
+10-06-25 BALANCE CERT                     177.00                        1,722.78Cr
+
+         BALANCE CERT CHG
+24-06-25 SMS Charges                        1.42                        1,721.36Cr
+
+         SMS Charges for MAY 25
+21-07-25 SERMAS-CHENNAI      196                    15,00,000.00    15,01,721.36Cr
+
+         BY INST 196 : MICR CLG (CTS)
+22-07-25 CIN:2507220001 65           1,48,225.00                    13,53,496.36Cr
+
+         CIN:2507220001545161
+22-07-25 CIN:2507220001 64           2,17,840.00                    11,35,656.36Cr
+
+         CIN:2507220001545168
+22-07-25 TO TRANSFER    63          11,30,000.00                        5,656.36Cr
+
+         TO TRANSFER TO 01/11361 TADI MOHANA VENKATA MANIKA
+25-07-25 SMS Charges                        0.24                        5,656.12Cr
+
+         SMS Charges for JUN 25
+01-08-25 SERMAS-CHENNAI      198                     3,80,000.00     3,85,656.12Cr
+
+         BY INST 198 : MICR CLG (CTS)
+11-08-25 TO CASH TADI   68           2,80,000.00                     1,05,656.12Cr
+
+         TO CASH TADI MIHANA VENKATA MANIKANTA REDDY
+11-08-25 TO CASH NULU   67           1,00,000.00                        5,656.12Cr
+
+         TO CASH NULU PAPLAPU RAJU
+----------------------------------------------------------------------------------------------------------------------------------
+Page Total:                       22,76,274.08    18,80,000.00        5,656.12Cr
+----------------------------------------------------------------------------------------------------------------------------------
+Grand Total:                    1,56,71,696.79  1,56,76,300.00       5,656.12Cr
+----------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+ Note: Cheques received in inward clearing will be considered for debiting/
+returning on the basis opening balance in account
+Unless the constituent notifies the bank of any discrepancy in this statement
+within 15 days from the date of statement, it will be construed that the
+transaction(s) in the statement are correct.
+
+
+
+                                 BANK OF BARODA              Date   :16-08-2025
+                                  KOMARIPALEM                Time   :  16:59:19
+         ADDRESS:
+         HELPLINE NO.  :  18005700/18005000
+         BRANCH PHONE NO.   :
+         MICR CODE: 533012025  IFSC CODE: BARB0VJKPLM        Page No:         7
+As On 16-08-2025
+----------------------------------------------------------------------------------------------------------------------------------
+ClrBal:        5,656.12    Unclr Bal:           0.00   Lien:           0.00*
+----------------------------------------------------------------------------------------------------------------------------------
+
+
+We  are  committed  to  treat  customers  fairly  as per BCSBI code of Bank's
+commitment to customers and Micro and Small Enterprises.
+For details please visit our website www.bankofbaroda.com or www.bcsbi.org.in
+
+Please contact your branch for registration of your MOBILE NUMBER and E-MAIL ID
+to get transaction alerts, other alerts and balance of your account through SMS.
+
+                             ABBREVIATIONS USED
+
+Retd - Returned Cheque                   SI   - Standing Instructions
+EC   - Error Corrected                   CBI  - Cheque Book Issue
+SP   - Stop Payment                      ECS  - Electronic Clearing Service
+INT  - Interest                          INCHGS-Incidental charges
+OBC  - Outward Bill for collection       MB   - Minimum Balance
+DAUE - Drawing Against Uncleared Effect  ISLIXN - Inter sol transactions
+
+         Pending penal charges (Not included in outstanding balance) : 0
+
+                        This is a computer generated statement.
+                            ****END OF STATEMENT****
+
+ Note: Cheques received in inward clearing will be considered for debiting/
+returning on the basis opening balance in account
+Unless the constituent notifies the bank of any discrepancy in this statement
+within 15 days from the date of statement, it will be construed that the
+transaction(s) in the statement are correct.
+
+
